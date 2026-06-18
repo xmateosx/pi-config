@@ -1,0 +1,17 @@
+# Sensitive files (don't commit)
+auth.json
+*.key
+*.pem
+.env
+.env.local
+
+# Sessions (too large, commit separately if needed)
+sessions/
+
+# Node modules
+node_modules/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db

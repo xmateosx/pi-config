@@ -1,0 +1,10 @@
+{
+  "lastChangelogVersion": "0.79.6",
+  "theme": "dark",
+  "defaultProvider": "openrouter",
+  "defaultModel": "~anthropic/claude-haiku-latest",
+  "packages": [
+    "npm:pi-web-access"
+  ],
+  "defaultThinkingLevel": "medium"
+}
